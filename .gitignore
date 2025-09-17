@@ -1,0 +1,27 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.env
+.venv
+
+# OS files
+.DS_Store
+
+# Build artifacts
+mac build/
+Archive/
+*.spec
+*.egg-info/
+dist/
+build/
+
+# Local data
+highscores.json
+
+# Videos and large media (keep tracked in repo, skip if too big)
+# If you install Git LFS later, you can track: *.mp4 *.mp3 *.png *.ttf
+
+# Sensitive
+WindowsVM Password.txt
